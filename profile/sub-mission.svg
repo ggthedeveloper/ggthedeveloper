@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 32" width="440" height="32">
+  <defs>
+    <linearGradient id="gText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFE08A"/>
+      <stop offset="55%" stop-color="#FFC83D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="gBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE08A"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="6" width="4" height="20" rx="2" fill="url(#gBar)"/>
+  <text x="15" y="21.5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" font-weight="800" letter-spacing="1.0" fill="url(#gText)">04 · MISSION-CRITICAL AI</text>
+</svg>
