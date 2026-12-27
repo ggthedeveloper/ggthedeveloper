@@ -1,0 +1,47 @@
+name: Auto Sync Streak & Contribution Telemetry
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *" # Off-hour 15-min schedule avoids top-of-hour queue delays
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: telemetry-sync
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Golden Streak Stats (Zero-Cache IST)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          options: "user=ggthedeveloper&theme=dark&hide_border=false&border=523c10&background=0d0a05&stroke=2e220b&ring=ffc83d&fire=f59e0b&currStreakNum=ffe08a&currStreakLabel=ffc83d&sideNums=fff4d6&sideLabels=d4a520&dates=a39572&timezone=Asia/Kolkata&starting_year=2025"
+          path: "profile/streak.svg"
+
+      - name: Generate Golden 52-Week Contribution Heatmap
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ggthedeveloper
+        run: python3 .github/scripts/sync_contributions.py
+
+      - name: Commit and Push Updated Telemetry
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg profile/contributions.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update live gold streak and contribution telemetry [skip ci]"
+            git pull --rebase origin main || true
+            git push
+          fi

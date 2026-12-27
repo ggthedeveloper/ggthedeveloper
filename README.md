@@ -39,6 +39,7 @@
   <a href="#technical-arsenal"><b>Stack</b></a> &nbsp;✦&nbsp;
   <a href="#certifications"><b>Certifications</b></a> &nbsp;✦&nbsp;
   <a href="#leadership--community"><b>Leadership</b></a> &nbsp;✦&nbsp;
+  <a href="#activity--stats"><b>Activity</b></a> &nbsp;✦&nbsp;
   <a href="#connect--collaborate"><b>Connect</b></a>
 </p>
 
@@ -274,6 +275,26 @@
 <br>
 
 
+
+<br>
+
+<!-- SECTION: GITHUB ACTIVITY & LIVE TELEMETRY -->
+<a id="activity--stats"></a>
+<p><img src="./profile/sec-activity.svg" width="100%" alt="GitHub Activity and Streak Telemetry" /></p>
+
+<p align="center">
+  <a href="https://github.com/ggthedeveloper">
+    <img src="./profile/streak.svg" alt="GitHub Streak Stats (Zero-Cache IST Sync)" />
+  </a>
+  <br><br>
+  <a href="https://github.com/ggthedeveloper?tab=overview">
+    <img src="./profile/contributions.svg" width="838" alt="GitHub 52-Week Golden Contribution Matrix (Zero-Cache IST Sync)" />
+  </a>
+  <br><br>
+  <a href="https://github.com/ggthedeveloper/ggthedeveloper/actions/workflows/streak-stats.yml">
+    <img src="https://img.shields.io/badge/Zero--Cache%20Sync-IST%20(UTC%2B5%3A30)-FFC83D?style=flat-square&logo=githubactions&logoColor=FFC83D&labelColor=1A1408" alt="Live Sync IST" />
+  </a>
+</p>
 
 <br>
 
