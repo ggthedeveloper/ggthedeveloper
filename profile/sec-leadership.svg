@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 52" width="1000" height="52">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1d1507"/>
+      <stop offset="55%" stop-color="#120d04"/>
+      <stop offset="100%" stop-color="#0d0a05"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffe08a"/>
+      <stop offset="50%" stop-color="#ffc83d"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="50" rx="10" fill="url(#bg)" stroke="#6b4d12" stroke-width="1.2"/>
+  <rect x="12" y="11" width="5" height="30" rx="2.5" fill="url(#bar)"/>
+  <circle cx="32" cy="26" r="3" fill="#ffc83d"/>
+  <text x="45" y="31.5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="16.5" font-weight="800" letter-spacing="1.4" fill="#fff4d6">LEADERSHIP &amp; COMMUNITY</text>
+  <rect x="836" y="14" width="146" height="24" rx="12" fill="#231908" stroke="#8a6518" stroke-width="1"/>
+  <text x="909" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#ffc83d">07 // COMMUNITY</text>
+</svg>

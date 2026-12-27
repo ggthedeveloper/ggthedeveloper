@@ -2,7 +2,7 @@
 
 <!-- HERO CODE-PIXEL PORTRAIT & GOLDEN BANNER -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/hero-code-portrait.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait Banner" />
+  <img src="./profile/hero-code-portrait.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
 </a>
 
 <br><br>
@@ -38,7 +38,7 @@
   <a href="#research--experience"><b>Research</b></a> &nbsp;✦&nbsp;
   <a href="#technical-arsenal"><b>Stack</b></a> &nbsp;✦&nbsp;
   <a href="#certifications"><b>Certifications</b></a> &nbsp;✦&nbsp;
-  <a href="#activity--stats"><b>Activity</b></a> &nbsp;✦&nbsp;
+  <a href="#leadership--community"><b>Leadership</b></a> &nbsp;✦&nbsp;
   <a href="#connect--collaborate"><b>Connect</b></a>
 </p>
 
@@ -49,26 +49,27 @@
 <br>
 
 <!-- SECTION: ABOUT ME -->
-<h3 id="about-me">✦ About Me</h3>
+<a id="about-me"></a>
+<p><img src="./profile/sec-about.svg" width="100%" alt="About Me" /></p>
 
 <table>
   <tr>
-    <td width="58%" valign="top">
-      <h4>⚡ Engineering Dossier</h4>
+    <td width="60%" valign="top">
+      <p><img src="./profile/sub-dossier.svg" width="100%" alt="Engineering Dossier" /></p>
       <p><b>🎓 Education:</b> B.Tech Computer Science @ <b>SRM University, AP</b></p>
       <p><b>🔬 Research:</b> Transformer Compression • <b>CoFi</b> Pruning • <b>QA-LoRA</b> Fine-Tuning</p>
-      <p><b>⚙️ Core Stack:</b> Python • PyTorch • FastAPI • React • TypeScript • SQLite / MongoDB</p>
+      <p><b>⚙️ Core Stack:</b> Python • PyTorch • FastAPI • React 19 • TypeScript • SQLite / MongoDB</p>
       <p><b>🌍 Applied AI:</b> Trustworthy AgriTech (AgriSync) • Compute Economics (Thumb-AI) • Monsoon Downscaling (MoES/IMD) • Railways Optimization</p>
       <p><b>🎮 Interactive Compute:</b> Three.js & WebGL 3D Simulations</p>
     </td>
-    <td width="42%" valign="middle" align="center">
+    <td width="40%" valign="middle" align="center">
       <a href="https://ggthedeveloper.github.io/MyPortfolio/">
         <img src="https://img.shields.io/badge/System-ONLINE%20%E2%97%8F-FFC83D?style=for-the-badge&labelColor=1A1408" alt="System Online" />
       </a>
       <br><br>
       <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Systems-D97706?style=flat-square&labelColor=1A1408" alt="Focus" />
       &nbsp;
-      <img src="https://img.shields.io/badge/Timezone-IST%20(UTC%2B5%3A30)-B45309?style=flat-square&labelColor=1A1408" alt="Timezone IST" />
+      <img src="https://img.shields.io/badge/Location-India%20(IST)-B45309?style=flat-square&labelColor=1A1408" alt="Location" />
       <br><br>
       <a href="https://ggthedeveloper.github.io/MyPortfolio/">
         <img src="https://img.shields.io/badge/Explore%20Interactive%20Portfolio-%E2%86%97-F59E0B?style=for-the-badge" alt="Interactive Portfolio" />
@@ -84,7 +85,8 @@
 <br>
 
 <!-- SECTION: FEATURED PROJECTS -->
-<h3 id="featured-projects">🏆 Featured Engineering Systems</h3>
+<a id="featured-projects"></a>
+<p><img src="./profile/sec-projects.svg" width="100%" alt="Featured Engineering Systems" /></p>
 
 | System | Domain & Highlights | Core Stack | Source & Live |
 |:---|:---|:---|:---|
@@ -103,19 +105,20 @@
 <br>
 
 <!-- SECTION: WHAT I WORK ON -->
-<h3 id="what-i-work-on">🎯 What I Work On</h3>
+<a id="what-i-work-on"></a>
+<p><img src="./profile/sec-focus.svg" width="100%" alt="What I Work On" /></p>
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4><img src="https://img.shields.io/badge/01-AI%20%26%20Deep%20Learning-FFC83D?style=flat-square&labelColor=1A1408" alt="01 AI" /></h4>
+      <p><img src="./profile/sub-ai-dl.svg" width="100%" alt="01 AI and Deep Learning" /></p>
       <ul>
         <li>Model training, compute-aware continuation economics, and rigorous empirical evaluation.</li>
         <li>Applied ML pipelines for atmospheric downscaling, urban hydrology, and grounded multimodal RAG.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4><img src="https://img.shields.io/badge/02-Efficient%20AI%20%26%20Compression-F59E0B?style=flat-square&labelColor=1A1408" alt="02 Efficient AI" /></h4>
+      <p><img src="./profile/sub-compression.svg" width="100%" alt="02 Efficient AI and Compression" /></p>
       <ul>
         <li><b>CoFi</b> structured coarse-to-fine pruning for Transformer architectures.</li>
         <li><b>QA-LoRA</b> parameter-efficient fine-tuning under quantization constraints.</li>
@@ -124,14 +127,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><img src="https://img.shields.io/badge/03-Full--Stack%20Systems-D97706?style=flat-square&labelColor=1A1408" alt="03 Systems" /></h4>
+      <p><img src="./profile/sub-fullstack.svg" width="100%" alt="03 Full-Stack Systems" /></p>
       <ul>
         <li>Asynchronous <b>FastAPI</b> & Python backends, REST APIs, SQLite FTS5 & MongoDB schemas.</li>
         <li>Reactive <b>React 19</b> & <b>TypeScript</b> interfaces with live telemetry and voice capabilities.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h4><img src="https://img.shields.io/badge/04-Mission--Critical%20AI-B45309?style=flat-square&labelColor=1A1408" alt="04 Impact" /></h4>
+      <p><img src="./profile/sub-mission.svg" width="100%" alt="04 Mission-Critical AI" /></p>
       <ul>
         <li>Verification-first digital agriculture advisor & multilingual KVK-aligned knowledge systems.</li>
         <li>Monsoon forecast downscaling (MoES/IMD) and Indian Railways block optimization.</li>
@@ -147,7 +150,8 @@
 <br>
 
 <!-- SECTION: RESEARCH & EXPERIENCE -->
-<h3 id="research--experience">🔬 Research & Academic Experience</h3>
+<a id="research--experience"></a>
+<p><img src="./profile/sec-research.svg" width="100%" alt="Research and Academic Experience" /></p>
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2600&pause=1000&color=FFC83D&background=0D0A05&center=true&vCenter=true&width=820&height=44&lines=%F0%9F%8F%9B%EF%B8%8F+IIT+Bhubaneswar+%E2%86%92+Transformer+Compression+%E2%80%A2+CoFi+Pruning+%E2%80%A2+QA-LoRA;%F0%9F%8E%93+SRM+University%2C+AP+%E2%86%92+QA-LoRA+LLM+Adaptation+%E2%80%A2+Efficient+Inference;%E2%9A%A1+Coding+Club+SRMAP+%E2%86%92+Associate+Convenor+%E2%80%A2+500%2B+Developers" alt="Research Timeline Animation" />
@@ -157,9 +161,9 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <h4>🏛️ IIT Bhubaneswar</h4>
+      <p><img src="./profile/sub-iitbbs.svg" width="100%" alt="IIT Bhubaneswar" /></p>
       <p>
-        <img src="https://img.shields.io/badge/Research%20Intern-May%20--%20July%202026-FFC83D?style=flat-square&labelColor=1A1408" alt="IIT Duration" />
+        <img src="https://img.shields.io/badge/May%20--%20July%202026-FFC83D?style=flat-square&labelColor=1A1408" alt="IIT Duration" />
         &nbsp;
         <img src="https://img.shields.io/badge/Mode-Remote-D97706?style=flat-square&labelColor=1A1408" alt="Remote" />
       </p>
@@ -168,9 +172,9 @@
       <p><code>PyTorch</code> • <code>Hugging Face</code> • <code>CoFi</code> • <code>QA-LoRA</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <h4>🎓 SRM University, AP</h4>
+      <p><img src="./profile/sub-srmap.svg" width="100%" alt="SRM University AP" /></p>
       <p>
-        <img src="https://img.shields.io/badge/Summer%20Research-June%20--%20July%202026-F59E0B?style=flat-square&labelColor=1A1408" alt="SRMAP Duration" />
+        <img src="https://img.shields.io/badge/June%20--%20July%202026-F59E0B?style=flat-square&labelColor=1A1408" alt="SRMAP Duration" />
         &nbsp;
         <img src="https://img.shields.io/badge/Mode-Remote-D97706?style=flat-square&labelColor=1A1408" alt="Remote" />
       </p>
@@ -190,7 +194,8 @@
 <br>
 
 <!-- SECTION: TECHNICAL ARSENAL -->
-<h3 id="technical-arsenal">🛠️ Technical Arsenal</h3>
+<a id="technical-arsenal"></a>
+<p><img src="./profile/sec-stack.svg" width="100%" alt="Technical Arsenal" /></p>
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -216,7 +221,8 @@
 <br>
 
 <!-- SECTION: CERTIFICATIONS -->
-<h3 id="certifications">📜 Verified Credentials & Certifications</h3>
+<a id="certifications"></a>
+<p><img src="./profile/sec-certs.svg" width="100%" alt="Verified Credentials and Certifications" /></p>
 
 <div align="center">
 
@@ -245,7 +251,8 @@
 <br>
 
 <!-- SECTION: LEADERSHIP & COMMUNITY -->
-<h3 id="leadership--community">🤝 Leadership & Community</h3>
+<a id="leadership--community"></a>
+<p><img src="./profile/sec-leadership.svg" width="100%" alt="Leadership and Community" /></p>
 
 <table>
   <tr>
@@ -270,31 +277,9 @@
 
 <br>
 
-<!-- SECTION: GITHUB ACTIVITY & ZERO-CACHE LIVE TELEMETRY -->
-<h3 id="activity--stats">📊 Live GitHub Activity & Streak Telemetry</h3>
-
-<p align="center">
-  <a href="https://github.com/ggthedeveloper">
-    <img src="./profile/streak.svg" alt="GitHub Streak Stats (Zero-Cache IST Sync)" />
-  </a>
-  <br><br>
-  <a href="https://github.com/ggthedeveloper?tab=overview">
-    <img src="./profile/contributions.svg" width="838" alt="GitHub 52-Week Golden Contribution Heatmap (Zero-Cache IST Sync)" />
-  </a>
-  <br><br>
-  <a href="https://github.com/ggthedeveloper/ggthedeveloper/actions/workflows/streak-stats.yml">
-    <img src="https://img.shields.io/badge/Zero--Cache%20Sync-Every%2015m%20%2B%20On%20Push%20(IST)-FFC83D?style=flat-square&logo=githubactions&logoColor=FFC83D&labelColor=1A1408" alt="Live Sync IST" />
-  </a>
-</p>
-
-<br>
-
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
-
-<br>
-
 <!-- SECTION: CONNECT & COLLABORATE -->
-<h3 id="connect--collaborate">📬 Connect & Collaborate</h3>
+<a id="connect--collaborate"></a>
+<p><img src="./profile/sec-connect.svg" width="100%" alt="Connect and Collaborate" /></p>
 
 <p align="center">
   <b>Open to AI/ML research collaborations, systems engineering roles, and impactful builds!</b>
