@@ -2,7 +2,7 @@
 
 <!-- HERO CODE-PIXEL PORTRAIT & GOLDEN BANNER -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/hero-code-portrait.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
+  <img src="./profile/hero-banner-v2.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
 </a>
 
 <br><br>
@@ -16,13 +16,13 @@
 
 <!-- GOLDEN VERIFIED PROFILE PILLS -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-MyPortfolio-FFC83D?style=for-the-badge&logo=googlechrome&logoColor=0D0A05&labelColor=1A1408" alt="Live Portfolio" />
+  <img src="https://img.shields.io/badge/Live%20Portfolio-MyPortfolio-FFC83D?style=for-the-badge&logo=googlechrome&logoColor=FFC83D&labelColor=1A1408" alt="Live Portfolio" />
 </a>
 <a href="https://github.com/ggthedeveloper">
   <img src="https://img.shields.io/badge/SRM%20University%2C%20AP-B.Tech%20CSE-D97706?style=for-the-badge&logo=googlescholar&logoColor=FFE08A&labelColor=1A1408" alt="SRM University AP" />
 </a>
 <a href="https://github.com/ggthedeveloper/VarshaPurvanumanAI">
-  <img src="https://img.shields.io/badge/SIH%202026-Developer-F59E0B?style=for-the-badge&logo=target&logoColor=0D0A05&labelColor=1A1408" alt="SIH 2026" />
+  <img src="https://img.shields.io/badge/SIH%202026-Developer-F59E0B?style=for-the-badge&logo=target&logoColor=FFC83D&labelColor=1A1408" alt="SIH 2026" />
 </a>
 <a href="https://komarev.com/ghpvc/?username=ggthedeveloper&color=d97706&labelColor=1a1408&style=for-the-badge&label=PROFILE+VIEWS">
   <img src="https://komarev.com/ghpvc/?username=ggthedeveloper&color=d97706&labelColor=1a1408&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -42,7 +42,7 @@
   <a href="#connect--collaborate"><b>Connect</b></a>
 </p>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 </div>
 
@@ -80,7 +80,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -100,7 +100,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -145,7 +145,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -189,7 +189,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -216,7 +216,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -246,7 +246,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -257,7 +257,7 @@
 <table>
   <tr>
     <td width="18%" align="center">
-      <img src="https://img.shields.io/badge/LEADERSHIP-FFC83D?style=for-the-badge&logo=codeforces&logoColor=0D0A05&labelColor=1A1408" alt="Leadership Badge" /><br><br>
+      <img src="https://img.shields.io/badge/LEADERSHIP-FFC83D?style=for-the-badge&logo=codeforces&logoColor=FFC83D&labelColor=1A1408" alt="Leadership Badge" /><br><br>
       <b>Coding Club<br>SRMAP</b>
     </td>
     <td width="82%">
@@ -273,7 +273,7 @@
 
 <br>
 
-<img src="./profile/gold-divider.svg" width="100%" alt="Gold Divider" />
+
 
 <br>
 
@@ -285,11 +285,11 @@
   <b>Open to AI/ML research collaborations, systems engineering roles, and impactful builds!</b>
   <br><br>
   <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-ggthedeveloper.github.io-FFC83D?style=for-the-badge&logo=googlechrome&logoColor=0D0A05&labelColor=1A1408" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-ggthedeveloper.github.io-FFC83D?style=for-the-badge&logo=googlechrome&logoColor=FFC83D&labelColor=1A1408" alt="Portfolio" />
   </a>
   &nbsp;
   <a href="https://github.com/ggthedeveloper">
-    <img src="https://img.shields.io/badge/GitHub-ggthedeveloper-F59E0B?style=for-the-badge&logo=github&logoColor=0D0A05&labelColor=1A1408" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-ggthedeveloper-F59E0B?style=for-the-badge&logo=github&logoColor=FFC83D&labelColor=1A1408" alt="GitHub" />
   </a>
   &nbsp;
   <a href="mailto:ggraipurchor@gmail.com">
