@@ -2,7 +2,7 @@
 
 <!-- HERO CODE-PIXEL PORTRAIT & GOLDEN BANNER -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/hero-banner-v2.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
+  <img src="./profile/hero-banner-v3.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
 </a>
 
 <br><br>
