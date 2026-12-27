@@ -55,7 +55,7 @@
 <table>
   <tr>
     <td width="60%" valign="top">
-      <p><img src="./profile/sub-dossier.svg" width="100%" alt="Engineering Dossier" /></p>
+      <h4>⚡ Engineering Dossier</h4>
       <p><b>🎓 Education:</b> B.Tech Computer Science @ <b>SRM University, AP</b></p>
       <p><b>🔬 Research:</b> Transformer Compression • <b>CoFi</b> Pruning • <b>QA-LoRA</b> Fine-Tuning</p>
       <p><b>⚙️ Core Stack:</b> Python • PyTorch • FastAPI • React 19 • TypeScript • SQLite / MongoDB</p>
@@ -111,14 +111,14 @@
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <p><img src="./profile/sub-ai-dl.svg" width="100%" alt="01 AI and Deep Learning" /></p>
+      <h4>01 · AI & Deep Learning</h4>
       <ul>
         <li>Model training, compute-aware continuation economics, and rigorous empirical evaluation.</li>
         <li>Applied ML pipelines for atmospheric downscaling, urban hydrology, and grounded multimodal RAG.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <p><img src="./profile/sub-compression.svg" width="100%" alt="02 Efficient AI and Compression" /></p>
+      <h4>02 · Efficient AI & Compression</h4>
       <ul>
         <li><b>CoFi</b> structured coarse-to-fine pruning for Transformer architectures.</li>
         <li><b>QA-LoRA</b> parameter-efficient fine-tuning under quantization constraints.</li>
@@ -127,14 +127,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p><img src="./profile/sub-fullstack.svg" width="100%" alt="03 Full-Stack Systems" /></p>
+      <h4>03 · Full-Stack Systems</h4>
       <ul>
         <li>Asynchronous <b>FastAPI</b> & Python backends, REST APIs, SQLite FTS5 & MongoDB schemas.</li>
         <li>Reactive <b>React 19</b> & <b>TypeScript</b> interfaces with live telemetry and voice capabilities.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <p><img src="./profile/sub-mission.svg" width="100%" alt="04 Mission-Critical AI" /></p>
+      <h4>04 · Mission-Critical AI</h4>
       <ul>
         <li>Verification-first digital agriculture advisor & multilingual KVK-aligned knowledge systems.</li>
         <li>Monsoon forecast downscaling (MoES/IMD) and Indian Railways block optimization.</li>
@@ -161,7 +161,7 @@
 <table width="100%">
   <tr>
     <td width="50%" align="center" valign="top">
-      <p><img src="./profile/sub-iitbbs.svg" width="100%" alt="IIT Bhubaneswar" /></p>
+      <h4>🏛️ IIT Bhubaneswar — Research Intern</h4>
       <p>
         <img src="https://img.shields.io/badge/May%20--%20July%202026-FFC83D?style=flat-square&labelColor=1A1408" alt="IIT Duration" />
         &nbsp;
@@ -172,7 +172,7 @@
       <p><code>PyTorch</code> • <code>Hugging Face</code> • <code>CoFi</code> • <code>QA-LoRA</code></p>
     </td>
     <td width="50%" align="center" valign="top">
-      <p><img src="./profile/sub-srmap.svg" width="100%" alt="SRM University AP" /></p>
+      <h4>🎓 SRM University, AP — Summer Research</h4>
       <p>
         <img src="https://img.shields.io/badge/June%20--%20July%202026-F59E0B?style=flat-square&labelColor=1A1408" alt="SRMAP Duration" />
         &nbsp;
