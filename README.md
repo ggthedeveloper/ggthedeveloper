@@ -1,15 +1,8 @@
 <div align="center">
 
-<!-- ANIMATED GOLDEN NAME HEADER -->
+<!-- UNIFIED ANIMATED GOLDEN HERO -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/animated-name.svg" width="100%" alt="Gaurav Gautam — Animated Golden Header" />
-</a>
-
-<br><br>
-
-<!-- HERO CODE-PIXEL PORTRAIT & GOLDEN BANNER -->
-<a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/hero-banner-v3.png" width="100%" alt="Gaurav Gautam — Golden Code-Pixel Portrait & Profile Hero" />
+  <img src="./profile/hero-animated.svg" width="100%" alt="Gaurav Gautam — Animated Golden Code-Pixel Portrait & Profile Hero" />
 </a>
 
 <br><br>
