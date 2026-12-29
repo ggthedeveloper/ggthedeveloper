@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" fill="none">
+  <rect x="0.5" y="0.5" width="879" height="53" rx="10" fill="#0D0A05" stroke="#3D2C0A"/>
+  <rect x="1" y="1" width="878" height="2" rx="1" fill="url(#scanGrad)" opacity="0.65">
+    <animate attributeName="opacity" values="0.3;0.85;0.3" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="27" r="5" fill="#FFC83D">
+    <animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="26" cy="27" r="9" stroke="#FFC83D" stroke-width="1" opacity="0.35">
+    <animate attributeName="r" values="6;12;6" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0;0.5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="24" fill="#FFF4D6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="0.06em">
+    LIVE TELEMETRY &amp; IST SYNC ACTIVE
+  </text>
+  <text x="46" y="40" fill="#A39476" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    Auto-syncs hourly &amp; on push (Asia/Kolkata) • Click badge below to trigger instant manual sync
+  </text>
+  <rect x="706" y="15" width="156" height="24" rx="6" fill="#1A1408" stroke="#5C3D09"/>
+  <text x="784" y="31" text-anchor="middle" fill="#FFC83D" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+    HOURLY + PUSH • IST
+  </text>
+  <defs>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0A05"/>
+      <stop offset="50%" stop-color="#FFC83D"/>
+      <stop offset="100%" stop-color="#0D0A05"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -96,8 +96,21 @@
 | **TEJVION-AI** | Local-first AI assistant with voice input, CV hand-gesture controls, hash-verified allowlisted tool security, and 393 automated tests | `TypeScript` `React` `Express` `Ollama` | [GitHub](https://github.com/ggthedeveloper/TEJVION-AI) |
 | **Thumb-AI** | Compute-aware training continuation & optimal stopping intelligence (`TCV`, asymptotic scaling laws, CUSUM regime detection, 48.2% avg compute saved) | `Python` `NumPy` `PyTorch` `Gemini API` | [GitHub](https://github.com/ggthedeveloper/Thumb-AI) |
 | **VarshaPurvanumanAI** | Regime-aware ML rainfall downscaling across **763 Indian districts** (-11.7% RMSE, -64.8% bias; SIH 2026 project for MoES/IMD) | `Python` `PyTorch` `FastAPI` `React 19` | [Live](https://varsha-purvanuman-ai.vercel.app/) • [GitHub](https://github.com/ggthedeveloper/VarshaPurvanumanAI) |
-| **DrainSense AI** | Urban waterlogging early-warning across **810 spatial grid cells (500m)** with calibrated XGBoost & TreeSHAP explainability | `Python` `XGBoost` `FastAPI` `Next.js` | [GitHub](https://github.com/ggthedeveloper/DrainSenseAI) |
+| **DrainSense AI** | Physics-informed urban flood nowcasting across **1,100 municipal grid cells (250 m)** (`0.9920 ROC-AUC`, `98.88%` precision, NDMA Form D-4 dispatch) | `Python` `XGBoost` `FastAPI` `Next.js` | [GitHub](https://github.com/ggthedeveloper/DrainSenseAI) |
+| **YatraApp** | Smart India trip planner using **0/1 Knapsack DP**, **2-Opt TSP** routing, crowd prediction, and direct ride/food/stay booking flows | `Python` `JavaScript` `Google Maps` `Gemini API` | [Live](https://ggthedeveloper.github.io/YatraApp-Trip-Planner/) • [GitHub](https://github.com/ggthedeveloper/YatraApp-Trip-Planner) |
 | **RailSamanvayAI** | Conflict-aware Indian Railways track maintenance block scheduling and asset failure risk solver | `Python` `Scikit-Learn` `FastAPI` `React` | [Live](https://rail-samanvay-ai.vercel.app/) • [GitHub](https://github.com/ggthedeveloper/RailSamanvayAI) |
+
+<details>
+<summary><b>⚡ Interactive Architecture Explorer — Click to expand system deep-dives</b></summary>
+<br>
+
+- **AgriSync** — Grounded in downloaded DPPQS IPM PDFs with page-level citations, Open-Meteo district weather, SQLite persistence, and 10-language Live 1-on-1 Voice AI ([Repo](https://github.com/ggthedeveloper/AgriSync))
+- **TakeNotes** — Local-first Hybrid RAG (`SQLite FTS5` + `NumPy` RRF) over academic PDFs, transcripts, and lectures with SM-2 flashcards, quizzes, and handwritten `.ttf`/PDF exports ([Repo](https://github.com/ggthedeveloper/TakeNotes))
+- **DrainSense AI v2.0** — 3-tier pipeline (`K-Means K=4` surface archetypes → `Platt-Calibrated XGBoost` → `Manning D8` cascade attribution) validated on `17,600` holdout cell states ([Repo](https://github.com/ggthedeveloper/DrainSenseAI))
+- **YatraApp** — Deterministic `0/1 Knapsack` attraction selection + `2-Opt` TSP routing + `GradientBoostingRegressor` crowd estimates across 60+ Indian landmarks ([Live](https://ggthedeveloper.github.io/YatraApp-Trip-Planner/))
+- **Thumb-AI** — `TCV` stopping frontier, CUSUM regime segmentation, and counterfactual LR/stop comparison saving `48.2%` average compute ([Repo](https://github.com/ggthedeveloper/Thumb-AI))
+
+</details>
 
 <br>
 
@@ -283,12 +296,20 @@
 <p><img src="./profile/sec-activity.svg" width="100%" alt="GitHub Activity and Streak Telemetry" /></p>
 
 <p align="center">
+  <img src="./profile/live-telemetry.svg" width="100%" alt="Live Telemetry & 15-Minute IST Sync" />
+  <br><br>
   <a href="https://github.com/ggthedeveloper">
-    <img src="./profile/streak.svg" alt="GitHub Streak Stats (Zero-Cache IST Sync)" />
+    <img src="./profile/streak.svg" alt="GitHub Streak Stats (Golden IST Sync)" />
   </a>
   <br><br>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ggthedeveloper&bg_color=0D0A05&color=FFC83D&line=D97706&point=FFF4D6&area=true&hide_border=false&border_color=3D2C0A&custom_title=Live%20Contribution%20Activity%20Wave" width="100%" alt="Live Contribution Activity Graph" />
+  <br><br>
   <a href="https://github.com/ggthedeveloper/ggthedeveloper/actions/workflows/streak-stats.yml">
-    <img src="https://img.shields.io/badge/Zero--Cache%20Sync-IST%20(UTC%2B5%3A30)-FFC83D?style=flat-square&logo=githubactions&logoColor=FFC83D&labelColor=1A1408" alt="Live Sync IST" />
+    <img src="https://img.shields.io/badge/Auto--Sync-Hourly%20%2B%20On%20Push%20(IST)-FFC83D?style=for-the-badge&logo=githubactions&logoColor=FFC83D&labelColor=1A1408" alt="Auto Sync IST" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/ggthedeveloper/ggthedeveloper/actions/workflows/streak-stats.yml">
+    <img src="https://img.shields.io/badge/Trigger%20Instant%20Sync-%E2%86%97-D97706?style=for-the-badge&labelColor=1A1408" alt="Trigger Instant Sync" />
   </a>
 </p>
 
