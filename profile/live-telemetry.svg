@@ -28,4 +28,23 @@
       <stop offset="100%" stop-color="#0D0A05"/>
     </linearGradient>
   </defs>
+  <!-- Animated Snowfall Layer -->
+  <g class="snow-layer">
+    <circle cx="52" cy="-12" r="2.2" fill="#FFFDF7" opacity="0.85"><animate attributeName="cy" values="-12;70" dur="9.86s" begin="-1.01s" repeatCount="indefinite"/><animate attributeName="cx" values="52;60;52" dur="6.9s" begin="-1.01s" repeatCount="indefinite"/></circle>
+    <circle cx="284" cy="-12" r="3.1" fill="#FFE8A3" opacity="0.77"><animate attributeName="cy" values="-12;70" dur="11.41s" begin="-1.73s" repeatCount="indefinite"/><animate attributeName="cx" values="284;286;284" dur="7.99s" begin="-1.73s" repeatCount="indefinite"/></circle>
+    <circle cx="110" cy="-12" r="2.3" fill="#FFC83D" opacity="0.79"><animate attributeName="cy" values="-12;70" dur="8.63s" begin="-7.55s" repeatCount="indefinite"/><animate attributeName="cx" values="110;120;110" dur="6.04s" begin="-7.55s" repeatCount="indefinite"/></circle>
+    <circle cx="731" cy="-12" r="2.6" fill="#FFFDF7" opacity="0.68"><animate attributeName="cy" values="-12;70" dur="8.31s" begin="-10.17s" repeatCount="indefinite"/><animate attributeName="cx" values="731;755;731" dur="5.82s" begin="-10.17s" repeatCount="indefinite"/></circle>
+    <circle cx="442" cy="-12" r="2.3" fill="#FFE8A3" opacity="0.43"><animate attributeName="cy" values="-12;70" dur="11.11s" begin="-2.52s" repeatCount="indefinite"/><animate attributeName="cx" values="442;435;442" dur="7.78s" begin="-2.52s" repeatCount="indefinite"/></circle>
+    <circle cx="232" cy="-12" r="3.1" fill="#FFC83D" opacity="0.73"><animate attributeName="cy" values="-12;70" dur="10.21s" begin="-7.72s" repeatCount="indefinite"/><animate attributeName="cx" values="232;256;232" dur="7.15s" begin="-7.72s" repeatCount="indefinite"/></circle>
+    <circle cx="556" cy="-12" r="3.3" fill="#FFFDF7" opacity="0.74"><animate attributeName="cy" values="-12;70" dur="6.78s" begin="-10.54s" repeatCount="indefinite"/><animate attributeName="cx" values="556;579;556" dur="4.75s" begin="-10.54s" repeatCount="indefinite"/></circle>
+    <circle cx="41" cy="-12" r="3.9" fill="#FFE8A3" opacity="0.87"><animate attributeName="cy" values="-12;70" dur="10.73s" begin="-8.33s" repeatCount="indefinite"/><animate attributeName="cx" values="41;64;41" dur="7.51s" begin="-8.33s" repeatCount="indefinite"/></circle>
+    <circle cx="668" cy="-12" r="1.9" fill="#FFC83D" opacity="0.87"><animate attributeName="cy" values="-12;70" dur="10.48s" begin="-3.88s" repeatCount="indefinite"/><animate attributeName="cx" values="668;681;668" dur="7.34s" begin="-3.88s" repeatCount="indefinite"/></circle>
+    <circle cx="525" cy="-12" r="2.0" fill="#FFFDF7" opacity="0.8"><animate attributeName="cy" values="-12;70" dur="11.35s" begin="-1.54s" repeatCount="indefinite"/><animate attributeName="cx" values="525;504;525" dur="7.94s" begin="-1.54s" repeatCount="indefinite"/></circle>
+    <circle cx="768" cy="-12" r="4.0" fill="#FFE8A3" opacity="0.86"><animate attributeName="cy" values="-12;70" dur="10.27s" begin="-5.33s" repeatCount="indefinite"/><animate attributeName="cx" values="768;751;768" dur="7.19s" begin="-5.33s" repeatCount="indefinite"/></circle>
+    <circle cx="404" cy="-12" r="1.7" fill="#FFC83D" opacity="0.84"><animate attributeName="cy" values="-12;70" dur="11.17s" begin="-7.03s" repeatCount="indefinite"/><animate attributeName="cx" values="404;391;404" dur="7.82s" begin="-7.03s" repeatCount="indefinite"/></circle>
+    <circle cx="754" cy="-12" r="3.2" fill="#FFFDF7" opacity="0.42"><animate attributeName="cy" values="-12;70" dur="9.64s" begin="-0.02s" repeatCount="indefinite"/><animate attributeName="cx" values="754;746;754" dur="6.75s" begin="-0.02s" repeatCount="indefinite"/></circle>
+    <circle cx="277" cy="-12" r="2.1" fill="#FFE8A3" opacity="0.68"><animate attributeName="cy" values="-12;70" dur="9.51s" begin="-6.85s" repeatCount="indefinite"/><animate attributeName="cx" values="277;281;277" dur="6.66s" begin="-6.85s" repeatCount="indefinite"/></circle>
+    <circle cx="284" cy="-12" r="3.0" fill="#FFC83D" opacity="0.62"><animate attributeName="cy" values="-12;70" dur="5.37s" begin="-10.81s" repeatCount="indefinite"/><animate attributeName="cx" values="284;268;284" dur="3.76s" begin="-10.81s" repeatCount="indefinite"/></circle>
+    <circle cx="207" cy="-12" r="3.4" fill="#FFFDF7" opacity="0.66"><animate attributeName="cy" values="-12;70" dur="5.45s" begin="-10.55s" repeatCount="indefinite"/><animate attributeName="cx" values="207;188;207" dur="3.81s" begin="-10.55s" repeatCount="indefinite"/></circle>
+  </g>
 </svg>
