@@ -108,4 +108,10 @@
     <circle cx="927" cy="-12" r="1.7" fill="#B45309" opacity="0.5"><animate attributeName="cy" values="-12;796" dur="5.48s" begin="-3.78s" repeatCount="indefinite"/><animate attributeName="cx" values="927;955;927" dur="3.84s" begin="-3.78s" repeatCount="indefinite"/></circle>
     <circle cx="433" cy="-12" r="2.0" fill="#D97706" opacity="0.56"><animate attributeName="cy" values="-12;796" dur="11.07s" begin="-8.03s" repeatCount="indefinite"/><animate attributeName="cx" values="433;459;433" dur="7.75s" begin="-8.03s" repeatCount="indefinite"/></circle>
   </g>
+  <path d="M1540 60 H1560 V80" stroke="#B45309" stroke-width="2.5" opacity="0.55">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M1540 720 H1560 V700" stroke="#B45309" stroke-width="2.5" opacity="0.55">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+  </path>
 </svg>
