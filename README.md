@@ -314,7 +314,11 @@
     <img src="./profile/streak.svg" alt="GitHub Streak Stats (Golden IST Sync)" />
   </a>
   <br><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ggthedeveloper&bg_color=0D0A05&color=FFC83D&line=D97706&point=FFF4D6&area=true&hide_border=false&border_color=3D2C0A&custom_title=Live%20Contribution%20Activity%20Wave" width="100%" alt="Live Contribution Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ggthedeveloper&bg_color=0D0A05&color=FFC83D&line=D97706&point=FFF4D6&area=true&hide_border=false&border_color=3D2C0A&custom_title=Live%20Contribution%20Activity%20Wave" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ggthedeveloper&bg_color=FAF7F0&color=B45309&line=D97706&point=1C1915&area=true&hide_border=false&border_color=D6C7A9&custom_title=Live%20Contribution%20Activity%20Wave" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=ggthedeveloper&bg_color=0D0A05&color=FFC83D&line=D97706&point=FFF4D6&area=true&hide_border=false&border_color=3D2C0A&custom_title=Live%20Contribution%20Activity%20Wave" width="100%" alt="Live Contribution Activity Graph" />
+  </picture>
   <br><br>
   <a href="https://github.com/ggthedeveloper/ggthedeveloper/actions/workflows/streak-stats.yml">
     <img src="https://img.shields.io/badge/Auto--Sync-Hourly%20%2B%20On%20Push%20(IST)-FFC83D?style=for-the-badge&logo=githubactions&logoColor=FFC83D&labelColor=1A1408" alt="Auto Sync IST" />
