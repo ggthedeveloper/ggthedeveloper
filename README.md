@@ -187,6 +187,14 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snow-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snow-divider-light.svg" />
+    <img src="./profile/snow-divider.svg" width="100%" alt="Animated Snow Divider" />
+  </picture>
+</p>
+
 <!-- SECTION: RESEARCH & EXPERIENCE -->
 <a id="research--experience"></a>
 <p><img src="./profile/sec-research.svg" width="100%" alt="Research and Academic Experience" /></p>
