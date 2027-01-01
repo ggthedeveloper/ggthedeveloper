@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="54" viewBox="0 0 880 54" fill="none">
+  <rect x="0.5" y="0.5" width="879" height="53" rx="10" fill="#FAF7F0" stroke="#D6C7A9"/>
+  <rect x="1" y="1" width="878" height="2" rx="1" fill="url(#scanGrad)" opacity="0.65">
+    <animate attributeName="opacity" values="0.3;0.85;0.3" dur="3.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="26" cy="27" r="5" fill="#B45309">
+    <animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="26" cy="27" r="9" stroke="#B45309" stroke-width="1" opacity="0.35">
+    <animate attributeName="r" values="6;12;6" dur="1.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.5;0;0.5" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="46" y="24" fill="#1C1915" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="0.06em">
+    LIVE TELEMETRY &amp; IST SYNC ACTIVE
+  </text>
+  <text x="46" y="40" fill="#574C3A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">
+    Auto-syncs hourly &amp; on push (Asia/Kolkata) • Click badge below to trigger instant manual sync
+  </text>
+  <rect x="706" y="15" width="156" height="24" rx="6" fill="#FFFDF9" stroke="#D6C7A9"/>
+  <text x="784" y="31" text-anchor="middle" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">
+    HOURLY + PUSH • IST
+  </text>
+  <defs>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF7F0"/>
+      <stop offset="50%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#FAF7F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Animated Snowfall Layer -->
+  <g class="snow-layer">
+    <circle cx="109" cy="-12" r="4.0" fill="#B45309" opacity="0.67"><animate attributeName="cy" values="-12;70" dur="10.81s" begin="-5.7s" repeatCount="indefinite"/><animate attributeName="cx" values="109;124;109" dur="7.57s" begin="-5.7s" repeatCount="indefinite"/></circle>
+    <circle cx="360" cy="-12" r="1.9" fill="#D97706" opacity="0.7"><animate attributeName="cy" values="-12;70" dur="11.28s" begin="-0.23s" repeatCount="indefinite"/><animate attributeName="cx" values="360;373;360" dur="7.9s" begin="-0.23s" repeatCount="indefinite"/></circle>
+    <circle cx="511" cy="-12" r="1.8" fill="#64748B" opacity="0.7"><animate attributeName="cy" values="-12;70" dur="5.25s" begin="-7.25s" repeatCount="indefinite"/><animate attributeName="cx" values="511;530;511" dur="3.67s" begin="-7.25s" repeatCount="indefinite"/></circle>
+    <circle cx="215" cy="-12" r="2.0" fill="#B45309" opacity="0.74"><animate attributeName="cy" values="-12;70" dur="8.39s" begin="-1.46s" repeatCount="indefinite"/><animate attributeName="cx" values="215;213;215" dur="5.87s" begin="-1.46s" repeatCount="indefinite"/></circle>
+    <circle cx="589" cy="-12" r="1.7" fill="#D97706" opacity="0.66"><animate attributeName="cy" values="-12;70" dur="7.34s" begin="-8.98s" repeatCount="indefinite"/><animate attributeName="cx" values="589;595;589" dur="5.14s" begin="-8.98s" repeatCount="indefinite"/></circle>
+    <circle cx="96" cy="-12" r="1.7" fill="#64748B" opacity="0.58"><animate attributeName="cy" values="-12;70" dur="5.79s" begin="-10.89s" repeatCount="indefinite"/><animate attributeName="cx" values="96;116;96" dur="4.05s" begin="-10.89s" repeatCount="indefinite"/></circle>
+    <circle cx="186" cy="-12" r="3.0" fill="#B45309" opacity="0.46"><animate attributeName="cy" values="-12;70" dur="10.56s" begin="-1.21s" repeatCount="indefinite"/><animate attributeName="cx" values="186;207;186" dur="7.39s" begin="-1.21s" repeatCount="indefinite"/></circle>
+    <circle cx="739" cy="-12" r="2.4" fill="#D97706" opacity="0.85"><animate attributeName="cy" values="-12;70" dur="9.8s" begin="-3.52s" repeatCount="indefinite"/><animate attributeName="cx" values="739;753;739" dur="6.86s" begin="-3.52s" repeatCount="indefinite"/></circle>
+    <circle cx="722" cy="-12" r="2.1" fill="#64748B" opacity="0.58"><animate attributeName="cy" values="-12;70" dur="11.4s" begin="-2.33s" repeatCount="indefinite"/><animate attributeName="cx" values="722;709;722" dur="7.98s" begin="-2.33s" repeatCount="indefinite"/></circle>
+    <circle cx="279" cy="-12" r="2.9" fill="#B45309" opacity="0.39"><animate attributeName="cy" values="-12;70" dur="6.44s" begin="-0.47s" repeatCount="indefinite"/><animate attributeName="cx" values="279;273;279" dur="4.51s" begin="-0.47s" repeatCount="indefinite"/></circle>
+    <circle cx="31" cy="-12" r="2.9" fill="#D97706" opacity="0.86"><animate attributeName="cy" values="-12;70" dur="7.94s" begin="-1.14s" repeatCount="indefinite"/><animate attributeName="cx" values="31;25;31" dur="5.56s" begin="-1.14s" repeatCount="indefinite"/></circle>
+    <circle cx="831" cy="-12" r="3.9" fill="#64748B" opacity="0.64"><animate attributeName="cy" values="-12;70" dur="5.47s" begin="-7.28s" repeatCount="indefinite"/><animate attributeName="cx" values="831;820;831" dur="3.83s" begin="-7.28s" repeatCount="indefinite"/></circle>
+    <circle cx="602" cy="-12" r="2.7" fill="#B45309" opacity="0.73"><animate attributeName="cy" values="-12;70" dur="9.31s" begin="-2.21s" repeatCount="indefinite"/><animate attributeName="cx" values="602;575;602" dur="6.52s" begin="-2.21s" repeatCount="indefinite"/></circle>
+    <circle cx="211" cy="-12" r="3.1" fill="#D97706" opacity="0.58"><animate attributeName="cy" values="-12;70" dur="9.11s" begin="-1.0s" repeatCount="indefinite"/><animate attributeName="cx" values="211;199;211" dur="6.38s" begin="-1.0s" repeatCount="indefinite"/></circle>
+    <circle cx="279" cy="-12" r="1.9" fill="#64748B" opacity="0.57"><animate attributeName="cy" values="-12;70" dur="10.4s" begin="-1.38s" repeatCount="indefinite"/><animate attributeName="cx" values="279;261;279" dur="7.28s" begin="-1.38s" repeatCount="indefinite"/></circle>
+    <circle cx="730" cy="-12" r="2.1" fill="#B45309" opacity="0.78"><animate attributeName="cy" values="-12;70" dur="11.31s" begin="-7.4s" repeatCount="indefinite"/><animate attributeName="cx" values="730;728;730" dur="7.92s" begin="-7.4s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
