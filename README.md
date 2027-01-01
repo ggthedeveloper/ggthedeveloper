@@ -126,6 +126,7 @@
 - **DrainSense AI v2.0** — 3-tier pipeline (`K-Means K=4` surface archetypes → `Platt-Calibrated XGBoost` → `Manning D8` cascade attribution) validated on `17,600` holdout cell states ([Repo](https://github.com/ggthedeveloper/DrainSenseAI))
 - **YatraApp** — Deterministic `0/1 Knapsack` attraction selection + `2-Opt` TSP routing + `GradientBoostingRegressor` crowd estimates across 60+ Indian landmarks ([Live](https://ggthedeveloper.github.io/YatraApp-Trip-Planner/))
 - **Thumb-AI** — `TCV` stopping frontier, CUSUM regime segmentation, and counterfactual LR/stop comparison saving `48.2%` average compute ([Repo](https://github.com/ggthedeveloper/Thumb-AI))
+- **Car-Racing-3D** — Equirectangular PMREM HDRI sky, `Reflector` planar reflections, `BokehPass` Depth of Field, `ShaderPass` color grading, and smooth spline AI/traffic ([Repo](https://github.com/ggthedeveloper/Car-Racing-3D))
 
 </details>
 
