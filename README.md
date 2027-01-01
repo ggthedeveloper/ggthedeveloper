@@ -304,7 +304,11 @@
 <p><img src="./profile/sec-activity.svg" width="100%" alt="GitHub Activity and Streak Telemetry" /></p>
 
 <p align="center">
-  <img src="./profile/live-telemetry.svg" width="100%" alt="Live Telemetry & 15-Minute IST Sync" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/live-telemetry.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/live-telemetry-light.svg" />
+    <img src="./profile/live-telemetry.svg" width="100%" alt="Live Telemetry & IST Sync" />
+  </picture>
   <br><br>
   <a href="https://github.com/ggthedeveloper">
     <img src="./profile/streak.svg" alt="GitHub Streak Stats (Golden IST Sync)" />
