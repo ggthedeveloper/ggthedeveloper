@@ -127,4 +127,10 @@
     <circle cx="941" cy="-12" r="2.5" fill="#FFFDF7" opacity="0.87"><animate attributeName="cy" values="-12;796" dur="9.8s" begin="-1.61s" repeatCount="indefinite"/><animate attributeName="cx" values="941;958;941" dur="6.86s" begin="-1.61s" repeatCount="indefinite"/></circle>
     <circle cx="242" cy="-12" r="2.3" fill="#FFE8A3" opacity="0.63"><animate attributeName="cy" values="-12;796" dur="6.7s" begin="-2.38s" repeatCount="indefinite"/><animate attributeName="cx" values="242;264;242" dur="4.69s" begin="-2.38s" repeatCount="indefinite"/></circle>
   </g>
+  <path d="M1540 60 H1560 V80" stroke="#FFC83D" stroke-width="2.5" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M1540 720 H1560 V700" stroke="#FFC83D" stroke-width="2.5" opacity="0.6">
+    <animate attributeName="opacity" values="0.3;0.95;0.3" dur="2.6s" begin="1.3s" repeatCount="indefinite"/>
+  </path>
 </svg>
