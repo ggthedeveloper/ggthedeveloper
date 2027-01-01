@@ -2,7 +2,11 @@
 
 <!-- UNIFIED ANIMATED GOLDEN HERO -->
 <a href="https://ggthedeveloper.github.io/MyPortfolio/">
-  <img src="./profile/hero-animated.svg" width="100%" alt="Gaurav Gautam — Animated Golden Code-Pixel Portrait & Profile Hero" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/hero-animated.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/hero-animated-light.svg" />
+    <img src="./profile/hero-animated.svg" width="100%" alt="Gaurav Gautam — Animated Golden Code-Pixel Portrait & Profile Hero" />
+  </picture>
 </a>
 
 <br><br>
