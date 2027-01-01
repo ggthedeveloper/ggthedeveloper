@@ -114,6 +114,7 @@
 | **VarshaPurvanumanAI** | Regime-aware ML rainfall downscaling across **763 Indian districts** (-22.3% gridded RMSE, -64.8% bias, 150 passing tests; SIH 2026) | `Python` `PyTorch` `FastAPI` `React 19` | [Live](https://varsha-purvanuman-ai.vercel.app/) • [GitHub](https://github.com/ggthedeveloper/VarshaPurvanumanAI) |
 | **DrainSense AI** | Physics-informed urban flood nowcasting across **1,100 municipal grid cells (250 m)** (`0.9920 ROC-AUC`, `98.88%` precision, NDMA Form D-4 dispatch) | `Python` `XGBoost` `FastAPI` `Next.js` | [GitHub](https://github.com/ggthedeveloper/DrainSenseAI) |
 | **YatraApp** | Smart India trip planner using **0/1 Knapsack DP**, **2-Opt TSP** routing, crowd prediction, and direct ride/food/stay booking flows | `Python` `JavaScript` `Google Maps` `Gemini API` | [Live](https://ggthedeveloper.github.io/YatraApp-Trip-Planner/) • [GitHub](https://github.com/ggthedeveloper/YatraApp-Trip-Planner) |
+| **Car-Racing-3D** | Three.js racing engine with **HDRI sky, planar reflections, clearcoat PBR, displacement/AO/roughness maps, DoF, volumetric fog & color grading** | `JavaScript` `Three.js` `WebGL` `Vitest` | [Live](https://car-racing-3-d.vercel.app) • [GitHub](https://github.com/ggthedeveloper/Car-Racing-3D) |
 | **RailSamanvayAI** | Conflict-aware Indian Railways track maintenance block scheduling and asset failure risk solver | `Python` `Scikit-Learn` `FastAPI` `React` | [Live](https://rail-samanvay-ai.vercel.app/) • [GitHub](https://github.com/ggthedeveloper/RailSamanvayAI) |
 
 <details>
