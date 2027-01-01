@@ -108,7 +108,7 @@
 | System | Domain & Highlights | Core Stack | Source & Live |
 |:---|:---|:---|:---|
 | **AgriSync** | Trustworthy India-wide digital agriculture platform with **10-language Live 1-on-1 Voice AI**, multimodal audio fallback, Open-Meteo telemetry, and grounded DPPQS PDF-RAG | `Python` `React` `SQLite` `Gemini API` | [GitHub](https://github.com/ggthedeveloper/AgriSync) |
-| **TakeNotes** | Local-first hybrid RAG study workspace combining SQLite FTS5 + NumPy RRF vector search with strict citation guardrails and EN/HI/Hinglish PDF exports | `Python` `FastAPI` `React 19` `SQLite` | [GitHub](https://github.com/ggthedeveloper/TakeNotes) |
+| **TakeNotes** | Local-first academic workspace turning lectures, PDFs, and transcripts into Hybrid RAG Q&A, SM-2 flashcards, quizzes, and handwritten `.ttf`/PDF exports | `Python` `FastAPI` `React 19` `SQLite` | [GitHub](https://github.com/ggthedeveloper/TakeNotes) |
 | **TEJVION-AI** | Local-first AI assistant with voice input, CV hand-gesture controls, hash-verified allowlisted tool security, and 393 automated tests | `TypeScript` `React` `Express` `Ollama` | [GitHub](https://github.com/ggthedeveloper/TEJVION-AI) |
 | **Thumb-AI** | Compute-aware training continuation & optimal stopping intelligence (`TCV`, asymptotic scaling laws, CUSUM regime detection, 48.2% avg compute saved) | `Python` `NumPy` `PyTorch` `Gemini API` | [GitHub](https://github.com/ggthedeveloper/Thumb-AI) |
 | **VarshaPurvanumanAI** | Regime-aware ML rainfall downscaling across **763 Indian districts** (-11.7% RMSE, -64.8% bias; SIH 2026 project for MoES/IMD) | `Python` `PyTorch` `FastAPI` `React 19` | [Live](https://varsha-purvanuman-ai.vercel.app/) • [GitHub](https://github.com/ggthedeveloper/VarshaPurvanumanAI) |
