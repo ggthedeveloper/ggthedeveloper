@@ -50,6 +50,7 @@
   <a href="#activity--stats"><b>Activity</b></a> &nbsp;✦&nbsp;
   <a href="#connect--collaborate"><b>Connect</b></a>
 </p>
+<p align="center"><sub>❄️ Adaptive Light &amp; Dark Theme • Click any section or expandable panel below</sub></p>
 
 
 
