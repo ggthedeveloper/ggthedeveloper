@@ -134,6 +134,14 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snow-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snow-divider-light.svg" />
+    <img src="./profile/snow-divider.svg" width="100%" alt="Animated Snow Divider" />
+  </picture>
+</p>
+
 <!-- SECTION: WHAT I WORK ON -->
 <a id="what-i-work-on"></a>
 <p><img src="./profile/sec-focus.svg" width="100%" alt="What I Work On" /></p>
