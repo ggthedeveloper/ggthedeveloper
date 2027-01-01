@@ -239,6 +239,14 @@
 
 <br>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snow-divider.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/snow-divider-light.svg" />
+    <img src="./profile/snow-divider.svg" width="100%" alt="Animated Snow Divider" />
+  </picture>
+</p>
+
 <!-- SECTION: TECHNICAL ARSENAL -->
 <a id="technical-arsenal"></a>
 <p><img src="./profile/sec-stack.svg" width="100%" alt="Technical Arsenal" /></p>
