@@ -435,4 +435,6 @@
 <!-- GOLDEN FOOTER WAVE -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0a05,55:5c3d09,100:ffc83d&height=110&section=footer" width="100%" alt="Golden Footer Wave" />
+  <br>
+  <sub>Crafted by <b>Gaurav Gautam</b> • Adaptive Light/Dark Mode &amp; Animated Snowfall</sub>
 </p>
