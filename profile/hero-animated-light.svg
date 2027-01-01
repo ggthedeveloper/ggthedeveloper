@@ -45,4 +45,30 @@
   <text x="742" y="252" fill="#78350F" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="600">
     AI / ML Engineer  &#8226;  Full-Stack Developer  &#8226;  Researcher
   </text>
+  <rect x="742" y="282" width="790" height="2" rx="1" fill="#E5D9C3"/>
+  <rect x="742" y="281" width="240" height="4" rx="2" fill="url(#lineSweepLight)">
+    <animate attributeName="x" values="742;1292;742" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="742" y="336" fill="#3F3830" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.5">
+    B.Tech CSE at SRM University, AP and former ML Research Intern at
+  </text>
+  <text x="742" y="370" fill="#3F3830" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.5">
+    IIT Bhubaneswar. Building verification-first AI systems, pruned
+  </text>
+  <text x="742" y="404" fill="#3F3830" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="22.5">
+    Transformers, and real-world full-stack apps with PyTorch &amp; React.
+  </text>
+  <rect x="742" y="454" width="790" height="252" rx="16" fill="#FFFDF9" stroke="#D6C7A9" stroke-width="1.5"/>
+  <text x="774" y="502" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700">research</text>
+  <text x="896" y="502" fill="#A8987A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">&#8594;</text>
+  <text x="928" y="502" fill="#1C1915" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">CoFi Structured Pruning  &#183;  QA-LoRA Compression</text>
+  <text x="774" y="556" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700">stack</text>
+  <text x="896" y="556" fill="#A8987A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">&#8594;</text>
+  <text x="928" y="556" fill="#1C1915" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">Python  &#183;  PyTorch  &#183;  FastAPI  &#183;  React 19  &#183;  TypeScript</text>
+  <text x="774" y="610" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700">systems</text>
+  <text x="896" y="610" fill="#A8987A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">&#8594;</text>
+  <text x="928" y="610" fill="#1C1915" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">AgriSync  &#183;  TakeNotes  &#183;  DrainSenseAI  &#183;  YatraApp</text>
+  <text x="774" y="664" fill="#B45309" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="700">role</text>
+  <text x="896" y="664" fill="#A8987A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">&#8594;</text>
+  <text x="928" y="664" fill="#1C1915" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19">SIH 2026 Developer  &#183;  Associate Convenor @ SRMAP</text>
 </svg>
