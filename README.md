@@ -284,6 +284,18 @@
   </picture>
 </p>
 
+<details>
+<summary><b>🛠️ Interactive Skill Breakdown — Click to expand domain competencies</b></summary>
+<br>
+
+- **AI & Compression:** PyTorch, Hugging Face Transformers, CoFi Structured Pruning, QA-LoRA, XGBoost, Calibrated Platt Scaling
+- **Backend & Data:** FastAPI, Python, SQLite FTS5 + WAL, GeoPandas, Shapely, Rasterio, Pytest
+- **Frontend & 3D:** React 19, TypeScript, Next.js 14, Tailwind CSS v4, Three.js / WebGL Post-Processing (`EffectComposer`, `BokehPass`, `Reflector`)
+
+</details>
+
+<br>
+
 <!-- SECTION: CERTIFICATIONS -->
 <a id="certifications"></a>
 <p><img src="./profile/sec-certs.svg" width="100%" alt="Verified Credentials and Certifications" /></p>
